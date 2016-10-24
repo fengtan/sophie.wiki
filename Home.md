@@ -1,1 +1,6 @@
-Welcome to the sophie wiki!
+## Documentation
+* [[Installation]]
+* [[Connection]]
+* [[Documents]]
+* [[Fields]]
+* [[Cores]]
