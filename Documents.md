@@ -16,17 +16,17 @@ Note that this is a virtual table, which means Sophie loads only the documents y
 
 ## Operations
 
-| Image                                                                                            | Description                        |
-|--------------------------------------------------------------------------------------------------|------------------------------------|
-|![Refresh](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/refresh.png)   ||
-|![Refresh](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/add.png)       ||
-|![Refresh](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/delete.png)    ||
-|![Refresh](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/clone.png)     ||
-|![Refresh](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/upload.png)    ||
-|![Refresh](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/add_field.png) ||
-|![Refresh](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/clear.png)     ||
-|![Refresh](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/commit.png)    ||
-|![Refresh](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/optimize.png)  ||
-|![Refresh](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/export.png)    ||
-|![Refresh](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/backup.png)    ||
-|![Refresh](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/restore.png)   ||
+| Image                                                                                              | Description                        |
+|----------------------------------------------------------------------------------------------------|------------------------------------|
+|![Refresh](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/refresh.png)     ||
+|![Add](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/add.png)             ||
+|![Delete](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/delete.png)       ||
+|![Clone](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/clone.png)         ||
+|![Upload](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/upload.png)       ||
+|![Add field](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/add_field.png) ||
+|![Clear](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/clear.png)         ||
+|![Commit](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/commit.png)       ||
+|![optimize](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/optimize.png)   ||
+|![Export](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/export.png)       ||
+|![Backup](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/backup.png)       ||
+|![Restore](https://raw.github.com/fengtan/sophie/master/src/main/resources/toolbar/restore.png)     ||
