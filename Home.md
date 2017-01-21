@@ -4,6 +4,8 @@
 * [[4.Documents]]: The Documents tab
 * [[5.Fields]]: The Fields tab
 * [[6.Cores]]: The Cores tab
+* [[7.System]]: The System tab
+* [[8.Files]]: The Files tab
 
 Additional resources:
 * [Javadoc](http://fengtan.github.io/sophie/javadoc/)
