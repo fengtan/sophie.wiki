@@ -6,6 +6,7 @@
 * [[6.Cores]]: The Cores tab
 * [[7.System]]: The System tab
 * [[8.Files]]: The Files tab
+* [[9.Contributing]]: How to contribute to Sophie
 
 Additional resources:
 * [Javadoc](http://fengtan.github.io/sophie/javadoc/)
