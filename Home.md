@@ -1,4 +1,4 @@
-* [[1.Installation]]: How to install and launch Sophie
+* [[1.Installation]]: How to compile and run Sophie
 * [[2.Configuration]]: How to tune Sophie
 * [[3.Connection]]: How to connect to Solr
 * [[4.Documents]]: The Documents tab
